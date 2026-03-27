@@ -24,3 +24,7 @@ Navigate to the staging URL and use your ​Switch edu-ID credentials. Please no
 
 <img width="1113" height="436" alt="Screenshot 2026-03-27 at 12 17 02 PM" src="https://github.com/user-attachments/assets/d456ed89-0e53-48a3-9f16-3aa48cbeb344" />
 
+### Admin Panel
+Click the Admin link in the bottom left.
+
+<img width="1211" height="1271" alt="Screenshot 2026-03-26 at 2 34 28 PM" src="https://github.com/user-attachments/assets/67816413-2ad5-46df-95cd-9b4dbab1d136" />
