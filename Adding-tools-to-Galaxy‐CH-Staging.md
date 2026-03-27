@@ -33,3 +33,9 @@ Click the Admin link in the bottom left.
 In the left sidebar, select Install and Uninstall. By default, the Galaxy Main Tool Shed connects from the staging instance. 
 
 <img width="1211" height="1271" alt="Screenshot 2026-03-26 at 2 37 36 PM" src="https://github.com/user-attachments/assets/73b40670-171c-4e0f-a762-98979889c5d7" />
+
+### Find Tool
+Search for the tool you need (e.g., "falco").
+
+<img width="1211" height="1271" alt="Screenshot 2026-03-26 at 2 38 10 PM" src="https://github.com/user-attachments/assets/52eaebc6-4833-4f4c-8635-5d6d2e021210" />
+
