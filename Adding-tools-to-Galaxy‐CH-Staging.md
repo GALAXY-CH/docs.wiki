@@ -76,5 +76,5 @@ A green history item indicates a successful run​ of the tool.
 
 <img width="1655" height="1029" alt="Screenshot 2026-03-27 at 1 19 07 PM" src="https://github.com/user-attachments/assets/790a433b-8280-4b6f-b708-b3cc8b537cc4" />
 
-
-
+## Data Persistence
+Please be aware that data on the staging instance is not permanent and may be cleared during system updates or testing cycles.
