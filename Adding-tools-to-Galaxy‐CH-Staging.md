@@ -56,9 +56,14 @@ Once the tool installation begins, you will be able to monitor the progress. The
 ## Verify Tool Execution 
 To manually verify that the tool installed in the previous step works as intended within the Galaxy UI: 
 
-### Upload Data​se
+### Upload Data​set
 Use the Upload tool to bring in the small datasets​. 
 
 <img width="1654" height="632" alt="Screenshot 2026-03-27 at 12 54 52 PM" src="https://github.com/user-attachments/assets/a83dc699-474c-469f-b9d2-8bfecb7ea29d" />
+
+### Run Tool 
+Select the tool Falco, point it to your uploaded dataset, and click Run Tool.
+
+<img width="1655" height="810" alt="Screenshot 2026-03-27 at 12 59 24 PM" src="https://github.com/user-attachments/assets/38c22259-c9db-4ee9-9c4a-40c91bd2ded5" />
 
 
