@@ -44,4 +44,7 @@ To install the tool to the staging instance, please click on the repository name
 
 <img width="1211" height="1271" alt="Screenshot 2026-03-26 at 2 38 57 PM" src="https://github.com/user-attachments/assets/6f8c6123-c07c-4f6f-978a-fddc389937d8" />
 
+### Configure Panel
+Choose which section of your tool panel the tool should appear in, then click OK. 
 
+<img width="1296" height="1271" alt="Screenshot 2026-03-26 at 2 41 17 PM" src="https://github.com/user-attachments/assets/ac1a67c2-a7d4-4d87-aad3-4f14067db8fa" />
