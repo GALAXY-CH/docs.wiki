@@ -21,4 +21,6 @@ If you do not have admin rights and require access, please contact @vipints.
 This is the standard "one-click" method for most tools. 
 ### Login
 Navigate to the staging URL and use your ​Switch edu-ID credentials. Please note that this staging instance is primarily used for testing new tools and features before they are deployed to the Galaxy Swiss server (usegalaxy.ch).
-<img width="1113" height="436" alt="Screenshot 2026-03-27 at 12 17 02 PM" src="https://github.com/user-attachments/assets/bd39d472-640a-44e0-a18a-8ec06e6da06d" />
+
+<img width="1113" height="436" alt="Screenshot 2026-03-27 at 12 17 02 PM" src="https://github.com/user-attachments/assets/d456ed89-0e53-48a3-9f16-3aa48cbeb344" />
+
