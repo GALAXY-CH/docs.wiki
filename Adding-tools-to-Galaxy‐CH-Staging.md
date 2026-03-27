@@ -39,3 +39,9 @@ Search for the tool you need (e.g., "falco").
 
 <img width="1211" height="1271" alt="Screenshot 2026-03-26 at 2 38 10 PM" src="https://github.com/user-attachments/assets/52eaebc6-4833-4f4c-8635-5d6d2e021210" />
 
+### Preview and Install
+To install the tool to the staging instance, please click on the repository name to preview it. Then, select the "Install" menu for the corresponding version to begin the installation process.
+
+<img width="1211" height="1271" alt="Screenshot 2026-03-26 at 2 38 57 PM" src="https://github.com/user-attachments/assets/6f8c6123-c07c-4f6f-978a-fddc389937d8" />
+
+
