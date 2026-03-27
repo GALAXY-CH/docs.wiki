@@ -20,4 +20,6 @@ If you do not have admin rights and require access, please contact @vipints.
 ## Install Tools via the Admin Interface
 This is the standard "one-click" method for most tools. 
 ### Login
-Navigate to the staging URL and use your ​Switch edu-ID credentials. Please note that this staging instance is primarily used for testing new tools and features before they are deployed to the Galaxy Swiss server (usegalaxy.ch).
+Navigate to the staging URL and use your ​Switch edu-ID credentials. Please note that this staging instance is primarily used for testing new tools and features before they are deployed to the Galaxy Swiss 
+<img width="1113" height="436" alt="Screenshot 2026-03-27 at 12 17 02 PM" src="https://github.com/user-attachments/assets/fa48d845-41a3-465a-929e-c6b099a01f70" />
+server (usegalaxy.ch).
