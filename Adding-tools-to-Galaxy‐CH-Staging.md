@@ -66,4 +66,15 @@ Select the tool Falco, point it to your uploaded dataset, and click Run Tool.
 
 <img width="1655" height="810" alt="Screenshot 2026-03-27 at 12 59 24 PM" src="https://github.com/user-attachments/assets/38c22259-c9db-4ee9-9c4a-40c91bd2ded5" />
 
+### Status 
+A ​g​rey history item indicates ​the tool is waiting to run.​
+
+<img width="1817" height="984" alt="Screenshot 2026-03-26 at 4 21 47 PM" src="https://github.com/user-attachments/assets/b05875d9-f9c1-4388-bc31-8115279f5f71" />
+
+### Summary
+A green history item indicates a successful run​ of the tool. 
+
+<img width="1655" height="1029" alt="Screenshot 2026-03-27 at 1 19 07 PM" src="https://github.com/user-attachments/assets/790a433b-8280-4b6f-b708-b3cc8b537cc4" />
+
+
 
