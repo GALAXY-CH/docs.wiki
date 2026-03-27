@@ -28,3 +28,8 @@ Navigate to the staging URL and use your ​Switch edu-ID credentials. Please no
 Click the Admin link in the bottom left.
 
 <img width="1211" height="1271" alt="Screenshot 2026-03-26 at 2 34 28 PM" src="https://github.com/user-attachments/assets/67816413-2ad5-46df-95cd-9b4dbab1d136" />
+
+### Tool Management 
+In the left sidebar, select Install and Uninstall. By default, the Galaxy Main Tool Shed connects from the staging instance. 
+
+<img width="1211" height="1271" alt="Screenshot 2026-03-26 at 2 37 36 PM" src="https://github.com/user-attachments/assets/73b40670-171c-4e0f-a762-98979889c5d7" />
