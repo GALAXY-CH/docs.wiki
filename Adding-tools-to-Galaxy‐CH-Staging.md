@@ -53,3 +53,12 @@ Once the tool installation begins, you will be able to monitor the progress. The
 
 <img width="1209" height="1271" alt="Screenshot 2026-03-26 at 2 42 16 PM" src="https://github.com/user-attachments/assets/32f0bc2f-ecf7-4e36-8076-62ea94daed1b" />
 
+## Verify Tool Execution 
+To manually verify that the tool installed in the previous step works as intended within the Galaxy UI: 
+
+### Upload Data​se
+Use the Upload tool to bring in the small datasets​. 
+
+<img width="1654" height="632" alt="Screenshot 2026-03-27 at 12 54 52 PM" src="https://github.com/user-attachments/assets/a83dc699-474c-469f-b9d2-8bfecb7ea29d" />
+
+
