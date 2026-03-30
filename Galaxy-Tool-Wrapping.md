@@ -12,6 +12,8 @@ The first step to getting your software tool deployed into any Galaxy instance i
 
 # Galaxy Wrapper 
 
+A Galaxy wrapper is a formal description of all inputs, outputs and parameters of your tool, so that Galaxy can generate a GUI out of it. [Planemo](https://planemo.readthedocs.io/en/master/writing_standalone.html) automates the process and is the standard for modern Galaxy development.
+
 ## Initialize with Planemo
 Use `planemo tool_init` to generate a skeleton XML file. Ensure you fill in a clear description, help text (in reStructuredText), and a citation (preferably a DOI). <br>
 A Galaxy tool wrapper consists of: <br>
