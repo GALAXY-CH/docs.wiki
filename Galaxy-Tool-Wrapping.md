@@ -1,0 +1,1 @@
+Uploading tools to the Galaxy ToolShed is best handled using Planemo, a command-line utility designed for Galaxy tool development. Following the standards set by the Intergalactic Utilities Commission (IUC) ensures your tool is reproducible, testable, and maintainable
