@@ -7,6 +7,9 @@ Uploading tools to the [Galaxy Tool Shed](https://toolshed.g2.bx.psu.edu/) is be
 ## Check for Existence
 Before creating a new tool wrapper, search the Galaxy [Main Tool Shed](http://toolshed.g2.bx.psu.edu/) and [Test Tool Shed](http://testtoolshed.g2.bx.psu.edu/) to ensure a wrapper for that software doesn't already exist.
 
+## Handling Tool Dependencies
+The first step to getting your software tool deployed into any Galaxy instance is to develop a Conda package for it. Conda is the de facto standard in many different communities to deploy software easily and reproducibly. If your software tool is from the Biomedical domain, we recommend the Bioconda channel. Otherwise, create a Conda package for conda-forge. 
+
 # Galaxy Wrapper 
 
 # Testing & Validation
