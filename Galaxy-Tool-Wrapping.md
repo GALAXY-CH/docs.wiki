@@ -17,14 +17,14 @@ Use `planemo tool_init` to generate a skeleton XML file. Ensure you fill in a cl
 A Galaxy tool wrapper consists of: <br>
 
 - `<tool>` root element with id, name, and version
-<description> brief tool description
-<requirements> for dependencies (conda packages, containers)
-<command> the actual command-line execution
-<inputs> parameter definitions
-<outputs> output file specifications
-<tests> automated tests
-<help> documentation in reStructuredText
-<citations> DOI references
+- `<description>` brief tool description
+- `<requirements>` for dependencies (conda packages, containers)
+- `<command>` the actual command-line execution
+- `<inputs>` parameter definitions
+- `<outputs>` output file specifications
+- `<tests>` automated tests
+- `<help>` documentation in reStructuredText
+- `<citations>` DOI references
 
 # Testing & Validation
 
