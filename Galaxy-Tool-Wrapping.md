@@ -1,3 +1,5 @@
+This page provides expert guidance for developing, testing, debugging, and publishing Galaxy tool wrappers. It covers the Galaxy tool XML schema (tool root, description, inputs, outputs, command, requirements, tests, help, citations), writing robust Planemo tests, generating .shed.yml metadata for Tool Shed submission, and best practices for dependency management (Conda and container support). <br>
+
 Uploading tools to the [Galaxy Tool Shed](https://toolshed.g2.bx.psu.edu/) is best handled using [Planemo](https://planemo.readthedocs.io/en/master/index.html), a command-line utility designed for Galaxy tool development. Following the standards set by the [Intergalactic Utilities Commission (IUC)](https://galaxy-iuc-standards.readthedocs.io/en/latest/) ensures your tool is reproducible, testable, and maintainable. 
 
 # Preparations 
