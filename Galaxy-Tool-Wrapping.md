@@ -3,6 +3,7 @@ This page provides expert guidance for developing, testing, debugging, and publi
 Uploading tools to the [Galaxy Tool Shed](https://toolshed.g2.bx.psu.edu/) is best handled using [Planemo](https://planemo.readthedocs.io/en/master/index.html), a command-line utility designed for Galaxy tool development. Following the standards set by the [Intergalactic Utilities Commission (IUC)](https://galaxy-iuc-standards.readthedocs.io/en/latest/) ensures your tool is reproducible, testable, and maintainable. 
 
 # Preparations 
+When creating new Galaxy tool wrappers from scratch or converting command-line tools to Galaxy wrappers, please follow the steps outlined below to avoid any duplication of effort.
 
 ## Check for Existence
 Before creating a new tool wrapper, search the Galaxy [Main Tool Shed](http://toolshed.g2.bx.psu.edu/) and [Test Tool Shed](http://testtoolshed.g2.bx.psu.edu/) to ensure a wrapper for that software doesn't already exist.
