@@ -12,6 +12,20 @@ The first step to getting your software tool deployed into any Galaxy instance i
 
 # Galaxy Wrapper 
 
+## Initialize with Planemo
+Use `planemo tool_init` to generate a skeleton XML file. Ensure you fill in a clear description, help text (in reStructuredText), and a citation (preferably a DOI). <br>
+A Galaxy tool wrapper consists of: <br>
+
+- `<tool>` root element with id, name, and version
+<description> brief tool description
+<requirements> for dependencies (conda packages, containers)
+<command> the actual command-line execution
+<inputs> parameter definitions
+<outputs> output file specifications
+<tests> automated tests
+<help> documentation in reStructuredText
+<citations> DOI references
+
 # Testing & Validation
 
 # Publishing to the Tool Shed
