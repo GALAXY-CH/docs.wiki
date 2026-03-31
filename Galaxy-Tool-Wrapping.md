@@ -30,10 +30,13 @@ A Galaxy tool wrapper consists of: <br>
 - `<citations>` DOI references
 
 ## Lint
-
 Please ensure you check the syntax of the wrapper using the `planemo lint` command. This will verify if there are any XML errors and ensure compliance with the [IUC standards](https://galaxy-iuc-standards.readthedocs.io/en/latest/best_practices.html).
 
+## Semantic Versioning
+Use the format `[SoftwareVersion]+galaxy[WrapperVersion]` (e.g., `1.2.3+galaxy0`) to distinguish between the underlying tool and the wrapper itself.
+
 # Testing & Validation
+Please ensure that every tool wrapper includes a `<tests>` section with sample input and expected output files. You should use Planemo to run these functional tests locally.
 
 ## Test Tool Locally 
 
