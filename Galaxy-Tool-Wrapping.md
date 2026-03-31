@@ -29,6 +29,13 @@ A Galaxy tool wrapper consists of: <br>
 - `<help>` documentation in reStructuredText
 - `<citations>` DOI references
 
+### ​`<command​> Block​`: 
+
+- Use Cheetah templating: `$variable_name` or `${variable_name}`
+- Conditional logic: `#if $param then... #end if`
+- Loop constructs: `#for $item in $collection... #end for`
+- CDATA sections for complex commands
+
 ## Lint
 Please ensure you check the syntax of the wrapper using the `planemo lint` command. This will verify if there are any XML errors and ensure compliance with the [IUC standards](https://galaxy-iuc-standards.readthedocs.io/en/latest/best_practices.html).
 
