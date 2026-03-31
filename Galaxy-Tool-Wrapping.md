@@ -29,6 +29,10 @@ A Galaxy tool wrapper consists of: <br>
 - `<help>` documentation in reStructuredText
 - `<citations>` DOI references
 
+## Lint
+
+Please ensure you check the syntax of the wrapper using the `planemo lint` command. This will verify if there are any XML errors and ensure compliance with the [IUC standards](https://galaxy-iuc-standards.readthedocs.io/en/latest/best_practices.html).
+
 # Testing & Validation
 
 # Publishing to the Tool Shed
