@@ -88,3 +88,10 @@ Modified artifacts can be uploaded using the following command. <br>
 $ planemo shed_update --check_diff --shed_target your_toolshed_label
 ```
 The `–check_diff` option here will ensure there are significant differences before uploading new contents to the tool shed.
+
+# Continuous Integration & Sharing
+## GitHub Integration
+Maintain your wrappers in a Galaxy-CH Git repository. We can use GitHub Actions to automate linting and testing with Planemo.
+
+## Submit to IUC 
+For tools of broad interest, consider submitting a pull request to the [IUC tools repository](https://github.com/galaxyproject/tools-iuc) to benefit from expert review and automated updates.
