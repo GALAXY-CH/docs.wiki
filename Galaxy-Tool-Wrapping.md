@@ -53,5 +53,23 @@ Please ensure that every tool wrapper includes a `<tests>` section with sample i
 
 You can view your new tool in a local Galaxy instance by running the command `planemo serve`. Once the command is executed, open http://127.0.0.1:9090/ in your web browser to view the tool.
 
-
 # Publishing to the Tool Shed
+To add tools to the Galaxy Tool Shed using Planemo, you must first configure your credentials, initialize a repository metadata file, and then use Planemo's "shed" commands to create and update the repository on the target Tool Shed.
+
+## Configure Your Tool Shed Account
+
+You need to provide Planemo with your Tool Shed API key so it can authenticate your uploads. Use the command `planemo config_init` to create a global configuration file.
+
+##  Initialize the Repository Metadata
+
+A single GitHub repository or locally managed directory of tools may correspond to any number of Tool Shed repositories. <br>
+Planemo maps files to Tool Shed repositories using a special file called `.shed.yml`. <br>
+```
+$ planemo shed_init --name="my_tools" 
+                    --owner="my-self" 
+                    --description="best_tool_in_town"
+                    [--remote_repository_url=<URL to .shed.yml on github>]
+                    [--homepage_url=<Homepage for tool.>]
+                    [--long_description=<long description>]
+                    [--category=<category name>]
+```
