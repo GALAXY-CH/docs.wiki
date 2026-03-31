@@ -33,6 +33,11 @@ A Galaxy tool wrapper consists of: <br>
 
 Please ensure you check the syntax of the wrapper using the `planemo lint` command. This will verify if there are any XML errors and ensure compliance with the [IUC standards](https://galaxy-iuc-standards.readthedocs.io/en/latest/best_practices.html).
 
+## Serve
+
+You can view your new tool in a local Galaxy instance by running the command `planemo serve`. Once the command is executed, open http://127.0.0.1:9090/ in your web browser to view the tool.
+
+
 # Testing & Validation
 
 # Publishing to the Tool Shed
