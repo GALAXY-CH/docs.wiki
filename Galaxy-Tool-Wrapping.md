@@ -73,3 +73,18 @@ $ planemo shed_init --name="my_tools"
                     [--long_description=<long description>]
                     [--category=<category name>]
 ```
+
+## Create a Repository
+
+Planemo can be used to used to publish “repositories” to the Tool Shed.<br>
+```
+planemo shed_create --shed_target your_toolshed_label
+```
+
+## Update a Repository
+
+Modified artifacts can be uploaded using the following command. <br>
+```
+$ planemo shed_update --check_diff --shed_target your_toolshed_label
+```
+The `–check_diff` option here will ensure there are significant differences before uploading new contents to the tool shed.
